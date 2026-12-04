@@ -22,11 +22,12 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: `${BRAND.name} — ${BRAND.tagline}`,
-  description: BRAND.description,
+  title: "BigData Quiz",
+  description: "Practice the IBM Big Data question bank on mobile or desktop.",
   icons: {
     icon: "/favicon.svg",
   },
+  manifest: "/manifest.webmanifest",
 };
 
 export const viewport = {

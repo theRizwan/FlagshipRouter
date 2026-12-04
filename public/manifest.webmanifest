@@ -1,0 +1,9 @@
+{
+  "name": "BigData Quiz",
+  "short_name": "BigData Quiz",
+  "description": "IBM Big Data question bank practice app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#4f46e5"
+}

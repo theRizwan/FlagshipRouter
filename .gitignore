@@ -46,6 +46,8 @@ next-env.d.ts
 
 .bin/*
 data/
+!src/data/
+!src/data/big-data-questions.js
 logs/*
 source/*
 .cursor/*
